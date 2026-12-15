@@ -4,6 +4,7 @@ x-stoplight:
 info:
   title: ;lkjhdsd
   version: '1.0'
+  description: hfdcvb
 servers:
   - url: 'http://localhost:3000'
 paths:
